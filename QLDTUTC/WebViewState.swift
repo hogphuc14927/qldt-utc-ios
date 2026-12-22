@@ -12,7 +12,7 @@ final class WebViewState: ObservableObject {
     @Published var currentURL: URL = WebViewState.homeURL
     @Published var errorMessage: String?
 
-    fileprivate weak var webView: WKWebView?
+    weak var webView: WKWebView?
 
     func goBack() {
         webView?.goBack()
